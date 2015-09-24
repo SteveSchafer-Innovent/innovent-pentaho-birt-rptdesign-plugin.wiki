@@ -1,4 +1,4 @@
-This plugin will act upon files with the .rptdesign file extension.  When you click "Open" for one of these files it will bring up the BIRT viewer showing the report.
+This plugin will act upon files with the .rptdesign file extension.  When you click "Open" for one of these files it will bring up the BIRT viewer showing the report.  It will not respond to the Schedule link.
 
 First clone this repository.
 
