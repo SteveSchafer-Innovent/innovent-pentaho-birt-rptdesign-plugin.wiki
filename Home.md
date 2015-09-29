@@ -12,7 +12,7 @@ To install this plugin do this:
 
 2. Install the BIRT viewer web application into the tomcat webapps folder.  Just putting the war file in there should be enough.
 
-3. Copy the dist folder and all its contents to biserver-ce/pentaho-solutions.
+3. Copy the folder birt-plugin from dist folder to biserver-ce/pentaho-solutions.
 
 4. Restart pentaho.
 
